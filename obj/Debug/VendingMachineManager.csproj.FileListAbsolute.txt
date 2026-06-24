@@ -1,0 +1,10 @@
+C:\Учёба\ПиРПП\VendingMachineManager\bin\Debug\VendingMachineManager.exe.config
+C:\Учёба\ПиРПП\VendingMachineManager\bin\Debug\VendingMachineManager.exe
+C:\Учёба\ПиРПП\VendingMachineManager\bin\Debug\VendingMachineManager.pdb
+C:\Учёба\ПиРПП\VendingMachineManager\obj\Debug\VendingMachineManager.csproj.AssemblyReference.cache
+C:\Учёба\ПиРПП\VendingMachineManager\obj\Debug\VendingMachineManager.LoginForm.resources
+C:\Учёба\ПиРПП\VendingMachineManager\obj\Debug\VendingMachineManager.Properties.Resources.resources
+C:\Учёба\ПиРПП\VendingMachineManager\obj\Debug\VendingMachineManager.csproj.GenerateResource.cache
+C:\Учёба\ПиРПП\VendingMachineManager\obj\Debug\VendingMachineManager.csproj.CoreCompileInputs.cache
+C:\Учёба\ПиРПП\VendingMachineManager\obj\Debug\VendingMachineManager.exe
+C:\Учёба\ПиРПП\VendingMachineManager\obj\Debug\VendingMachineManager.pdb
